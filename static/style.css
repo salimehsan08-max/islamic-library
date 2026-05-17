@@ -1,0 +1,196 @@
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+    text-align:center;
+    margin:0;
+    padding:0;
+}
+
+/* Navbar */
+
+.navbar{
+    background:darkgreen;
+    padding:10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:yellow;
+}
+
+/* Bismillah */
+
+.bismillah{
+    color:white;
+    background:green;
+    padding:12px;
+    font-size:35px;
+    border-radius:10px;
+    margin:15px;
+    direction:rtl;
+    font-weight:bold;
+}
+
+/* Main Heading */
+
+h1{
+    background:green;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    margin:15px;
+    font-size:40px;
+}
+
+/* Profile Section */
+
+.profile{
+    margin-top:20px;
+}
+
+.profile img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid green;
+}
+
+.profile h2{
+    margin-top:10px;
+    color:darkgreen;
+    font-size:30px;
+}
+
+.profile p{
+    color:#444;
+    font-size:20px;
+}
+
+/* Hadees Section */
+
+.hadees{
+    background:white;
+    margin:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px lightgray;
+}
+
+.urdu-text{
+    color:darkgreen;
+    font-size:38px;
+    direction:rtl;
+    font-weight:bold;
+}
+
+.urdu-translation{
+    font-size:26px;
+    color:black;
+    direction:rtl;
+    margin-top:15px;
+}
+
+.hindi-translation{
+    font-size:24px;
+    color:#333;
+    margin-top:15px;
+}
+
+.english-translation{
+    font-size:20px;
+    color:green;
+    font-style:italic;
+    margin-top:15px;
+}
+
+/* About Section */
+
+.about-section{
+    background:white;
+    margin:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px lightgray;
+}
+
+.about-section h2{
+    color:darkgreen;
+    font-size:35px;
+}
+
+.about-urdu{
+    font-size:28px;
+    direction:rtl;
+    color:darkgreen;
+    line-height:50px;
+    font-weight:bold;
+}
+
+.about-english{
+    font-size:22px;
+    color:#333;
+    line-height:40px;
+    margin-top:30px;
+}
+
+/* Library */
+
+.library{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+/* Book Card */
+
+.book-card{
+    background:white;
+    width:250px;
+    margin:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px gray;
+}
+
+.book-image{
+    width:180px;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.book-card h2{
+    font-size:28px;
+}
+
+.book-card p{
+    font-size:20px;
+}
+
+/* Buttons */
+
+button{
+    background:green;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:darkgreen;
+}

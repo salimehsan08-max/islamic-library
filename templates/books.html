@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Books</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<a href="/">Home</a>
+
+<a href="/about">About</a>
+
+<a href="/books">Books</a>
+
+</nav>
+
+<h1>Islamic Books</h1>
+
+<div class="library">
+
+{% for book in books %}
+
+<div class="book-card">
+
+<img src="{{ url_for('static', filename=book.image) }}" class="book-image">
+
+<h2>{{ book.title }}</h2>
+
+<p>{{ book.author }}</p>
+
+<a href="{{ book.pdf }}" target="_blank">
+
+<button>Read PDF</button>
+
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>
